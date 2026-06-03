@@ -8,6 +8,6 @@
     <!-- public — resolves from nuget.org, must be KEPT -->
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <!-- private/unreachable — must be STRIPPED (fail-open) -->
-    <PackageReference Include="ModMed.Internal.Auth" Version="2.4.1" />
+    <PackageReference Include="Acme.Internal.Auth" Version="2.4.1" />
   </ItemGroup>
 </Project>

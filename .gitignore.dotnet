@@ -1,0 +1,4 @@
+bin/
+obj/
+packages.lock.json
+sca-resolve.generated.csproj
