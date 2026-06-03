@@ -610,8 +610,8 @@
         <!-- INJECTED FOR sca_maven TEST: simulated private/internal artifact.
              Not on Maven Central; only resolvable via the private repo below. -->
         <dependency>
-            <groupId>com.oracle.internal.auth</groupId>
-            <artifactId>oracle-sso-client</artifactId>
+            <groupId>com.modmed.internal.auth</groupId>
+            <artifactId>modmed-sso-client</artifactId>
             <version>2.4.1</version>
         </dependency>
 
@@ -880,11 +880,11 @@
 
     <!-- INJECTED FOR sca_maven TEST: simulated private Artifactory.
          Unreachable without credentials; the workflow should strip this
-         (host=artifactory.oraci.oraclecorp.com) along with the dep above. -->
+         (host=artifactory.modmed.com) along with the dep above. -->
     <repositories>
         <repository>
-            <id>oracle-internal</id>
-            <url>https://artifactory.oraci.oraclecorp.com/maven</url>
+            <id>modmed-internal</id>
+            <url>https://artifactory.modmed.com/maven</url>
         </repository>
     </repositories>
 
